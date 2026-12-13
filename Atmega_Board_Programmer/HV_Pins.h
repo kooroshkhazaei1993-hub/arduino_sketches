@@ -56,7 +56,7 @@ That will ensure that those directories now are using the same file.
       BS1     = A3,           //  6 (PD4)     
       XTAL1   = A4,           //  9 (XTAL1)     
       XA0     = A5,           // 11 (PD5)     
-      XA1     =  2,           // 12 (PD6)     
+      XA1     =  1,           // 12 (PD6)     
       PAGEL   =  3,           // 13 (PD7)     
       BS2     =  4,           // 25 (PC2)     
       VCC     =  5,           // 7 and 20 (VCC and AVCC)
